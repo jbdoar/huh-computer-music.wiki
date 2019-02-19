@@ -23,3 +23,7 @@ Jason:
 - Could have a scheme when it's in chaos where it jumps from basin to basin in the attractor. What if we trigger the next note when there's a basin switch? Can this be represented in a composition? 
 - Defining the voice of the ... each voice is a composition of functions. We leave it up to the user how that composition is set up. Then, the way they can learn how to do that -- how it's set up in our particular system -- it by looking at the example notebooks. Even after we've set up a melody or set of melodies that are generated from some generator (e.g. a ODE system) there are other params that you might want to control (e.g. bifrucation parameter). How do we make these parameters controllable in real time? 
 
+Alex: 
+- To accomplish this level of control in a near realtime way, we need to have the functions determined by the user (their composition) to be acting on a immutable state (i.e. the parameters for the function). At a small interval window (2ms? X hz, whatever), inference needs to be performed on the functions given that state. 
+- When we turn a nob, it merely modified that state, giving the user the experience of changing elements of the musical composition when really their changing parameters. 
+
