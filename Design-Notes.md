@@ -3,6 +3,19 @@ Attendees:
 - Alex, @alxrsgrtn
 - Jason, @jbdoar
 
-
+## Goals for project
+Jason: 
+- Central part: Take some time series data, e.g. chaotic dynamical systems, noise sources, etc. Then, using functions from numpy and scipy that emulate the modules of an analog synth, the user can generate interesting melodies. 
+- Take cool melodies and harmonies produced, generate them in a live way. 
+Alex: 
+- Goal: Get users for the project. Have them appreciate the beauty of experimental computer generated music. Make the hard parts easy for them. 
+Jason: 
+- Wouldn't it be nice if users had easy leavers they could pull? To mess with? For example, we could orient the project to an embedded device -- a raspberry pi. A potenitometer's voltage change can translate into a parameter change that adjusts the music in real time. Instead of a potenitometer, why can't it be keystrokes on a keyboard? 
+Alex: I like that goal. It's valuable to use a design pattern s.t. we can have multiple easy-to-use clients that let people intuit good music. 
+Jason: 
+- constant in lorenz is a bifrucation param -- Rho or `r` in our existing code. If you adjust that param you can get other interesting things, like damped oscillations. Or periodic solutions. It will do a loop-de-loop around the basins of attractors. 
+- Some way to vary the initial conditions -- but also `r` -- you can get a lot of expressiveness out of just this one system. 
+- Also: There are other params that the user has to decide on, for artistic reasons, to compose the song. What scale will this be mapped to? Do we quantize (sample-and-hold) twice a second, or could we discretize other ways? 
+- Could have a scheme when it's in chaos where it jumps from basin to basin in the attractor. What if we trigger the next note when there's a basin switch? Can this be represented in a composition? 
 
 
