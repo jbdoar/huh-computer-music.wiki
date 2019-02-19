@@ -28,3 +28,8 @@ Alex:
 - When we turn a nob, it merely modified that state, giving the user the experience of changing elements of the musical composition when really their changing parameters. 
 
 Jason: That model sounds a lot like how the arduino works. 
+
+...
+
+
+Alex: Inspiration for how this library could be structured: https://github.com/kkroening/ffmpeg-python
