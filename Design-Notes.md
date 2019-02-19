@@ -3,7 +3,7 @@ Attendees:
 - Alex, @alxrsgrtn
 - Jason, @jbdoar
 
-## Goals for project
+## General Discussion
 Jason: 
 - Central part: Take some time series data, e.g. chaotic dynamical systems, noise sources, etc. Then, using functions from numpy and scipy that emulate the modules of an analog synth, the user can generate interesting melodies. 
 - Take cool melodies and harmonies produced, generate them in a live way. 
