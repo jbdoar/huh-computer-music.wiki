@@ -33,3 +33,5 @@ Jason: That model sounds a lot like how the arduino works.
 
 
 Alex: Inspiration for how this library could be structured: https://github.com/kkroening/ffmpeg-python
+
+Alex + Jason: Let's create interfaces or typeclasses or some sort of strict standard to organize our functions in the library. 
