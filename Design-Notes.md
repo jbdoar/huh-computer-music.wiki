@@ -27,3 +27,4 @@ Alex:
 - To accomplish this level of control in a near realtime way, we need to have the functions determined by the user (their composition) to be acting on a immutable state (i.e. the parameters for the function). At a small interval window (2ms? X hz, whatever), inference needs to be performed on the functions given that state. 
 - When we turn a nob, it merely modified that state, giving the user the experience of changing elements of the musical composition when really their changing parameters. 
 
+Jason: That model sounds a lot like how the arduino works. 
